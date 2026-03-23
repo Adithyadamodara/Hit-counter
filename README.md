@@ -1,53 +1,18 @@
 
 # Hit Counter
 
-A simple yet powerful page view counter application built with Flask and Redis. Tracks the number of times your page has been visited and displays the count in real-time.
-
-## Features
-
-- **Simple Web Server**: Lightweight Flask-based HTTP server
-- **Real-time Counter**: Uses Redis for fast, persistent hit counting
-- **Containerized**: Fully containerized with Docker for easy deployment
-- **Easy Setup**: Docker Compose orchestration for simple one-command deployment
-- **Resilient**: Automatic retry mechanism for Redis connection failures
-
-## Prerequisites
-
-- Docker and Docker Compose installed on your system
-  - [Install Docker Desktop](https://www.docker.com/products/docker-desktop)
-  - Docker Desktop includes Docker Compose
-
-Alternatively, if not using Docker:
-- Python 3.9 or higher
-- Redis server running locally or remotely
+A simple web hit counter using Flask, Redis, and Nginx.
 
 ## Quick Start
 
-### Using Docker Compose (Recommended)
+1. Ensure Docker and Docker Compose are installed.
 
-1. Clone or navigate to the project directory:
+2. Run:
    ```bash
-   cd Hit-counter
+   docker compose up --build
    ```
 
-2. Start the application:
-   ```bash
-   docker-compose up
-   ```
-
-3. Open your browser and visit:
-   ```
-   http://localhost:5000
-   ```
-
-The page will display the hit count and increment each time you refresh.
-
-### Without Docker
-
-1. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
+3. Visit `http://localhost` to see the hit count.
 
 2. Ensure Redis is running on your system (or configure the host in `app.py`)
 
